@@ -24,12 +24,21 @@
     <link rel="canonical" href="https://shxin.kr/portfolio" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Portfolio - 신성은진" />
-    <meta name="twitter:description" content="2026 Shin-sungeunjin's Portfolio" />
-    <meta name="twitter:image" content="https://shxin.kr/assets/og/portfolio.png?v=8382784691" />
+    <meta
+      name="twitter:description"
+      content="2026 Shin-sungeunjin's Portfolio"
+    />
+    <meta
+      name="twitter:image"
+      content="https://shxin.kr/assets/og/portfolio.png?v=8382784691"
+    />
     <meta name="twitter:image:alt" content="Portfolio" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@900&amp;display=swap&amp;text=%E8%81%96%E8%BE%9B" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@900&amp;display=swap&amp;text=%E8%81%96%E8%BE%9B"
+    />
     <link rel="stylesheet" href="../CSS/style.css" />
     <link rel="stylesheet" href="../CSS/portfolio.css" />
     <link
@@ -40,6 +49,9 @@
     <title>Portfolio</title>
     <script src="../JS/fakedrag.js" defer></script>
     <script src="../JS/footer-layout.js" defer></script>
+    <script src="../JS/scroll-hint.js" defer></script>
+    <script src="../JS/scroll-rotation.js" defer></script>
+    <script src="../JS/section-reveal.js" defer></script>
   </head>
   <body>
     <section id="first">
@@ -54,6 +66,7 @@
         <h2 class="serif">Shin<br />Sung-eunjin,<br />Developer</h2>
         <div class="shin">辛</div>
       </footer>
+      <span class="scroll-hint serif">Scroll down ↓</span>
     </section>
     <section id="second">
       <header>
@@ -61,15 +74,20 @@
         <div class="gothic en">Shin sung-eunjin</div>
       </header>
       <main class="infobox">
-        <img src="./assets/me.webp" alt="Myself" loading="lazy" decoding="async" />
+        <img
+          src="./assets/me.webp"
+          alt="Myself"
+          loading="lazy"
+          decoding="async"
+        />
         <div class="serif bold">Birth:</div>
         <div class="serif">2010-06-14</div>
       </main>
       <footer class="serif">
-        예시적 시각 자료는 글 내용을 시각화하여 보여 주는 데 목적이 있다. 설명적
-        시각 자료는 글 내용을 시각화하여 제시하는 목적에 더하여 글에서 다룬
-        내용을 보완하는 목적으로 쓰인다. Anna answered the question by nodding
-        uneasily. In fact, Jane knew what her friend was thinking.
+        <span class="footer-reveal">
+          항상 새로운 가치를 창출하는 통섭형 개발자, 신성은진 입니다. I'm
+          Seong-eunjin Shin, a T-shaped developer driven to create new value.
+        </span>
       </footer>
     </section>
     <footer id="footer">
