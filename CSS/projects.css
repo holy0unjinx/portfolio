@@ -155,7 +155,9 @@ main #contents {
 
 .project-article p {
   margin-top: 0.5rem;
+  text-indent: 1em;
   text-align: justify;
+  word-break: keep-all;
 }
 
 @media (min-width: 48rem) {

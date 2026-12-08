@@ -3,6 +3,16 @@ html {
   width: 100%;
 }
 
+.back {
+  position: fixed;
+  left: 1rem;
+  background-color: white;
+  color: black;
+  text-decoration: underline;
+  transform: none;
+  cursor: pointer;
+}
+
 header {
   width: 100%;
   text-align: center;
